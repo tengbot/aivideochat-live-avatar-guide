@@ -1,11 +1,20 @@
 # AIVideoChat Live Video Avatar Browser Guide
 
-Reference directory and CLI helper for [AIVideoChat](https://aivideochat.im/), a browser WebRTC workspace where users talk via microphone with 7 live lip-synced AI video partners while keeping their own camera off by default.
+Reference directory and browser guide for [AIVideoChat](https://aivideochat.im/), a browser WebRTC workspace where users talk via microphone with live lip-synced AI video partners (Mia, Yuna, Sophie, Elena, Aria, and Lucas) while keeping their own camera optional.
+
+## Core Pages (4 High-Intent Entry Points)
+
+| Core Page | Canonical URL | Highlight |
+| --- | --- | --- |
+| [AIVideoChat Home — Make an AI Character Talk](https://aivideochat.im/) | `https://aivideochat.im/` | Live face-to-face browser AI partners, optional camera vision, 6 cr/min |
+| [AI Video Chat with AI Characters](https://aivideochat.im/ai-video-chat) | `https://aivideochat.im/ai-video-chat` | Free voice preview ($0) + browser video chat, no app install |
+| [AI Video Call — 1-on-1 Face-to-Face Calls](https://aivideochat.im/ai-video-call) | `https://aivideochat.im/ai-video-call` | Full-duplex 1-on-1 browser voice and video calls |
+| [Free Voice Preview & Warm-Up](https://aivideochat.im/ai-video-call-free) | `https://aivideochat.im/ai-video-call-free` | Free Voice Warm-Up ($0, 3 turns, no sign-in) across 15 looping hosts |
 
 ## Live Video Avatar Studios
 
 | Studio Guide | Canonical URL | Mode |
-|---|---|---|
+| --- | --- | --- |
 | [Talk to an AI Character Live on Video (Camera Off)](https://aivideochat.im/talk-to-ai-character) | `https://aivideochat.im/talk-to-ai-character` | Mic-only voice -> live lip-synced video avatar |
 | [Interactive AI Avatar Studio](https://aivideochat.im/interactive-ai-avatar) | `https://aivideochat.im/interactive-ai-avatar` | Mic-only voice -> live lip-synced video avatar |
 | [Conversational AI Avatar in Browser](https://aivideochat.im/conversational-ai-avatar) | `https://aivideochat.im/conversational-ai-avatar` | Mic-only voice -> live lip-synced video avatar |
@@ -19,5 +28,11 @@ Reference directory and CLI helper for [AIVideoChat](https://aivideochat.im/), a
 | [AI Someone to Talk To (Camera Off)](https://aivideochat.im/ai-someone-to-talk-to) | `https://aivideochat.im/ai-someone-to-talk-to` | Mic-only voice -> live lip-synced video avatar |
 
 ## Transparent Pricing & Specs
-- No recurring subscription; one-time guest packs from `$4.90` Quick Pass (`36 cr`) & `$9.90` Try Pack (`100 cr`).
-- Works directly in Chrome, Safari (iOS 16.4+), and Edge with zero software installs and 100% auto-refunds on failed connects.
+
+- **Free Voice Warm-Up**: `$0` (3 turns, no sign-in required) on [ai-video-call-free](https://aivideochat.im/ai-video-call-free).
+- **One-Time Pay-As-You-Go Pack**: No recurring subscription; live 1-on-1 video calls run at `6 cr/min` (`$9.90` one-time pack = `16+` minutes).
+- **Compatibility**: Works directly in Chrome, Safari (iOS 16.4+), and Edge with zero software installs and automatic refunds on failed connects.
+
+## License
+
+MIT License — see [LICENSE](LICENSE).
